@@ -5,7 +5,7 @@ The working group addresses the challenge of establishing trustworthy AI agent i
 ATHENA will define requirements and describe a reference architecture for identity anchoring, delegation verification and the identity and delegation lifecycle, including suspension, expiry, revocation and recovery after compromise. It will assess how network APIs could communicate current subscription, identity and delegation status with minimal disclosure, enabling services to distinguish valid credentials from permissions that have been withdrawn. The work will build on ITU-T XSTR.ATHENA and relevant identity and authorization specifications.
 
 ## Charter
-📄 [Web](https://fg-tida-wg6.github.io/WG6-ATHENA-charter/) · 📑 [PDF](https://fg-tida-wg6.github.io/WG6-ATHENA-charter/wg-charter.pdf) *(publication pending)*  
+📄 [Web](https://fg-tida-wg6.github.io/WG6-ATHENA-charter/) · 📑 [PDF](https://fg-tida-wg6.github.io/WG6-ATHENA-charter/wg-charter.pdf)
 Source: [`WG6-ATHENA-charter`](https://github.com/fg-tida-wg6/WG6-ATHENA-charter) · [Draft charter](https://github.com/fg-tida-wg6/WG6-ATHENA-charter/blob/main/src/doc/index.rst)
 
 ## Specifications
